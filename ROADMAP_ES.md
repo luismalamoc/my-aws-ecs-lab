@@ -3,6 +3,8 @@
 > Proyecto de aprendizaje: una API "hello world" en Python (FastAPI) corriendo en **ECS sobre EC2** (Free Tier) y expuesta públicamente con un **Application Load Balancer**.
 >
 > **Fecha del plan:** Abril 2026 — todas las versiones revisadas a esta fecha.
+>
+> **Versión en inglés:** [ROADMAP_EN.md](./ROADMAP_EN.md)
 
 ---
 
@@ -47,7 +49,8 @@
 ```
 my-aws-ecs-lab/
 ├── README.md
-├── ROADMAP.md                        # este archivo
+├── ROADMAP_ES.md                     # este archivo
+├── ROADMAP_EN.md
 ├── LICENSE
 ├── .gitignore
 ├── app/                              # API Python (FastAPI hello world)
