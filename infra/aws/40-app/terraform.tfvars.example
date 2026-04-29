@@ -1,0 +1,2 @@
+tfstate_bucket = "tfstate-ecs-lab-<TU_ACCOUNT_ID>-us-east-1"
+image_tag      = "0.1.0"
